@@ -1,0 +1,11 @@
+file,vertices,edges,weighted_cut_value,binary_solution,runtime_seconds,status,error
+N40_seed0.txt,,,,,0.067743,FAILED,"4, (LICENSE) Fail to solve problem"
+N40_seed1.txt,,,,,0.063517,FAILED,"4, (LICENSE) Fail to solve problem"
+N40_seed2.txt,,,,,0.044018,FAILED,"4, (LICENSE) Fail to solve problem"
+N40_seed3.txt,,,,,0.067451,FAILED,"4, (LICENSE) Fail to solve problem"
+N40_seed4.txt,,,,,0.040390,FAILED,"4, (LICENSE) Fail to solve problem"
+N40_seed5.txt,,,,,0.040473,FAILED,"4, (LICENSE) Fail to solve problem"
+N40_seed6.txt,,,,,0.074867,FAILED,"4, (LICENSE) Fail to solve problem"
+N40_seed7.txt,,,,,0.065206,FAILED,"4, (LICENSE) Fail to solve problem"
+N40_seed8.txt,,,,,0.063048,FAILED,"4, (LICENSE) Fail to solve problem"
+N40_seed9.txt,,,,,0.122591,FAILED,"4, (LICENSE) Fail to solve problem"

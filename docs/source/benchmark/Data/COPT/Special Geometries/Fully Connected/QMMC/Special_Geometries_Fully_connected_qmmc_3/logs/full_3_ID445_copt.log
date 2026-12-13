@@ -1,0 +1,54 @@
+Setting log file to /home/cluxtc/maxcut_output/Special_Geometries_Fully_connected_qmmc_3/logs/full_3_ID445_copt.log
+Setting parameter 'TimeLimit' to 300
+Setting parameter 'RelGap' to 0
+No license found. The size is limited to 2000 variables and 2000 constraints
+Please apply for a license from www.shanshu.ai/copt
+
+Model fingerprint: ec9608d1
+
+Using Cardinal Optimizer v8.0.7 (e9a62f7d0e) on Linux (Red Hat Enterprise Linux 9.7 (Plow) - x86_64)
+The CPU model is AMD EPYC 7413 24-Core Processor
+Hardware has 16 physical cores and 16 logical cores. Using instruction set X86_NATIVE (1)
+Minimizing a MIP problem
+
+The original problem has:
+    18 rows, 9 columns and 39 non-zero elements
+    9 binaries
+
+Starting the MIP solver with 16 threads and 32 tasks
+
+Presolving the problem
+
+The presolved problem has:
+    5 rows, 5 columns and 12 non-zero elements
+    5 binaries
+
+Problem info:
+    Range of matrix coefficients:    [1e+00,1e+00]
+    Range of rhs coefficients:       [1e+00,1e+00]
+    Range of bound coefficients:     [1e+00,1e+00]
+    Range of cost coefficients:      [2e-02,8e-01]
+    Density of cost:                     100.0%
+
+     Nodes    Active  LPit/n  IntInf     BestBound  BestSolution     Gap   Time
+         0         1      --       0 -1.421600e+00            --     Inf  0.08s
+H        0         1      --       0 -1.421600e+00  0.000000e+00 100.00%  0.08s
+H        0         1      --       0 -1.421600e+00 -1.629726e-02  98.85%  0.10s
+         0         1      --       4 -3.432037e-01 -1.629726e-02  95.25%  0.11s
+         0         1      --       4 -3.432037e-01 -1.629726e-02  95.25%  0.19s
+         0         1      --       0 -1.629726e-02 -1.629726e-02  0.000%  0.31s
+         1         0     1.0       0 -1.629726e-02 -1.629726e-02  0.000%  0.33s
+         1         0     1.0       0 -1.629726e-02 -1.629726e-02  0.000%  0.35s
+
+Best solution   : -0.016297261
+Best bound      : -0.016297261
+Best gap        : 0.0000%
+Solve time      : 0.80
+Solve node      : 1
+MIP status      : solved
+Solution status : integer optimal (relative gap limit 0)
+
+Violations      :     absolute     relative
+    bounds      :            0            0
+    rows        :            0            0
+    integrality :            0

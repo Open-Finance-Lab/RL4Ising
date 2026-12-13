@@ -1,0 +1,77 @@
+Setting log file to /home/cluxtc/maxcut_output/Special_Geometries_Fully_connected_qmmc_8/logs/full_8_ID311_copt.log
+Setting parameter 'TimeLimit' to 300
+Setting parameter 'RelGap' to 0
+No license found. The size is limited to 2000 variables and 2000 constraints
+Please apply for a license from www.shanshu.ai/copt
+
+Model fingerprint: 8bd85e5b
+
+Using Cardinal Optimizer v8.0.7 (e9a62f7d0e) on Linux (Red Hat Enterprise Linux 9.7 (Plow) - x86_64)
+The CPU model is AMD EPYC 7413 24-Core Processor
+Hardware has 16 physical cores and 16 logical cores. Using instruction set X86_NATIVE (1)
+Minimizing a MIP problem
+
+The original problem has:
+    108 rows, 44 columns and 244 non-zero elements
+    44 binaries
+
+Starting the MIP solver with 16 threads and 32 tasks
+
+Presolving the problem
+
+The presolved problem has:
+    48 rows, 36 columns and 124 non-zero elements
+    36 binaries
+
+Problem info:
+    Range of matrix coefficients:    [1e+00,1e+00]
+    Range of rhs coefficients:       [1e+00,1e+00]
+    Range of bound coefficients:     [1e+00,1e+00]
+    Range of cost coefficients:      [1e-03,8e+00]
+    Density of cost:                     100.0%
+
+     Nodes    Active  LPit/n  IntInf     BestBound  BestSolution     Gap   Time
+         0         1      --       0 -3.590641e+01            --     Inf  0.04s
+H        0         1      --       0 -3.590641e+01  0.000000e+00 100.00%  0.04s
+H        0         1      --       0 -3.590641e+01 -3.720999e+00  89.64%  0.05s
+         0         1      --      18 -1.784927e+01 -3.720999e+00  79.15%  0.06s
+H        0         1      --      18 -1.784927e+01 -8.170768e+00  54.22%  0.06s
+H        0         1      --      18 -1.784927e+01 -1.114880e+01  37.54%  0.09s
+         0         1      --      22 -1.650527e+01 -1.114880e+01  32.45%  0.13s
+H        0         1      --      22 -1.650527e+01 -1.116034e+01  32.38%  0.14s
+         0         1      --      21 -1.589878e+01 -1.116034e+01  29.80%  0.14s
+         0         1      --      22 -1.519424e+01 -1.116034e+01  26.55%  0.14s
+         0         1      --      21 -1.519351e+01 -1.116034e+01  26.55%  0.15s
+         0         1      --      22 -1.479501e+01 -1.116034e+01  24.57%  0.15s
+         0         1      --      23 -1.432295e+01 -1.116034e+01  22.08%  0.15s
+         0         1      --      20 -1.378085e+01 -1.116034e+01  19.02%  0.16s
+         0         1      --      19 -1.369000e+01 -1.116034e+01  18.48%  0.16s
+
+     Nodes    Active  LPit/n  IntInf     BestBound  BestSolution     Gap   Time
+H        0         1      --      19 -1.369000e+01 -1.210346e+01  11.59%  0.17s
+         0         1      --      19 -1.369000e+01 -1.210346e+01  11.59%  0.17s
+         0         1      --      23 -1.340402e+01 -1.210346e+01  9.703%  0.17s
+         0         1      --      22 -1.331663e+01 -1.210346e+01  9.110%  0.17s
+H        0         1      --      22 -1.331663e+01 -1.245196e+01  6.493%  0.18s
+         0         1      --      22 -1.331663e+01 -1.245196e+01  6.493%  0.18s
+         0         1      --      21 -1.302623e+01 -1.245196e+01  4.409%  0.18s
+         0         1      --      27 -1.286281e+01 -1.245196e+01  3.194%  0.18s
+         0         1      --      27 -1.286281e+01 -1.245196e+01  3.194%  0.19s
+         0         1      --      17 -1.250949e+01 -1.245196e+01  0.460%  0.19s
+         0         1      --      17 -1.250949e+01 -1.245196e+01  0.460%  0.19s
+         0         1      --       0 -1.245196e+01 -1.245196e+01  0.000%  0.19s
+         1         0    53.0       0 -1.245196e+01 -1.245196e+01  0.000%  0.20s
+         1         0    53.0       0 -1.245196e+01 -1.245196e+01  0.000%  0.20s
+
+Best solution   : -12.451958045
+Best bound      : -12.451958045
+Best gap        : 0.0000%
+Solve time      : 0.20
+Solve node      : 1
+MIP status      : solved
+Solution status : integer optimal (relative gap limit 0)
+
+Violations      :     absolute     relative
+    bounds      :            0            0
+    rows        :            0            0
+    integrality :            0

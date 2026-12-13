@@ -1,0 +1,73 @@
+Setting log file to /home/cluxtc/maxcut_output/Special_Geometries_Fully_connected_qmmc_8/logs/full_8_ID334_copt.log
+Setting parameter 'TimeLimit' to 300
+Setting parameter 'RelGap' to 0
+No license found. The size is limited to 2000 variables and 2000 constraints
+Please apply for a license from www.shanshu.ai/copt
+
+Model fingerprint: c80fbc82
+
+Using Cardinal Optimizer v8.0.7 (e9a62f7d0e) on Linux (Red Hat Enterprise Linux 9.7 (Plow) - x86_64)
+The CPU model is AMD EPYC 7413 24-Core Processor
+Hardware has 16 physical cores and 16 logical cores. Using instruction set X86_NATIVE (1)
+Minimizing a MIP problem
+
+The original problem has:
+    108 rows, 44 columns and 244 non-zero elements
+    44 binaries
+
+Starting the MIP solver with 16 threads and 32 tasks
+
+Presolving the problem
+
+The presolved problem has:
+    60 rows, 36 columns and 148 non-zero elements
+    36 binaries
+
+Problem info:
+    Range of matrix coefficients:    [1e+00,1e+00]
+    Range of rhs coefficients:       [1e+00,1e+00]
+    Range of bound coefficients:     [1e+00,1e+00]
+    Range of cost coefficients:      [2e-01,5e+00]
+    Density of cost:                     100.0%
+
+     Nodes    Active  LPit/n  IntInf     BestBound  BestSolution     Gap   Time
+         0         1      --       0 -2.440748e+01            --     Inf  0.04s
+H        0         1      --       0 -2.440748e+01  0.000000e+00 100.00%  0.04s
+         0         1      --      24 -5.690377e+00 -1.554312e-15 100.00%  0.05s
+H        0         1      --      24 -5.690377e+00 -7.248296e-01  87.26%  0.05s
+H        0         1      --      24 -5.690377e+00 -1.156290e+00  79.68%  0.07s
+H        0         1      --      24 -5.690377e+00 -1.314392e+00  76.90%  0.07s
+         0         1      --      24 -4.766261e+00 -1.314392e+00  72.42%  0.10s
+         0         1      --      24 -4.766261e+00 -1.314392e+00  72.42%  0.10s
+         0         1      --      22 -3.424468e+00 -1.314392e+00  61.62%  0.11s
+         0         1      --      23 -2.616926e+00 -1.314392e+00  49.77%  0.11s
+H        0         1      --      23 -2.616926e+00 -1.809729e+00  30.85%  0.11s
+         0         1      --      24 -2.489280e+00 -1.809729e+00  27.30%  0.12s
+         0         1      --      22 -2.474541e+00 -1.809729e+00  26.87%  0.12s
+         0         1      --      24 -2.402373e+00 -1.809729e+00  24.67%  0.12s
+         0         1      --      28 -2.324501e+00 -1.809729e+00  22.15%  0.12s
+
+     Nodes    Active  LPit/n  IntInf     BestBound  BestSolution     Gap   Time
+         0         1      --      31 -2.295477e+00 -1.809729e+00  21.16%  0.13s
+         0         1      --      25 -2.241550e+00 -1.809729e+00  19.26%  0.14s
+         0         1      --      23 -2.157466e+00 -1.809729e+00  16.12%  0.14s
+         0         1      --      28 -1.987655e+00 -1.809729e+00  8.952%  0.15s
+         0         1      --      28 -1.987655e+00 -1.809729e+00  8.952%  0.15s
+         0         1      --      29 -1.868020e+00 -1.809729e+00  3.120%  0.15s
+         0         1      --      29 -1.868020e+00 -1.809729e+00  3.120%  0.15s
+         0         1      --       0 -1.809729e+00 -1.809729e+00  0.000%  0.15s
+         1         0    54.0       0 -1.809729e+00 -1.809729e+00  0.000%  0.16s
+         1         0    54.0       0 -1.809729e+00 -1.809729e+00  0.000%  0.16s
+
+Best solution   : -1.809729224
+Best bound      : -1.809729224
+Best gap        : 0.0000%
+Solve time      : 0.16
+Solve node      : 1
+MIP status      : solved
+Solution status : integer optimal (relative gap limit 0)
+
+Violations      :     absolute     relative
+    bounds      :            0            0
+    rows        :            0            0
+    integrality :            0

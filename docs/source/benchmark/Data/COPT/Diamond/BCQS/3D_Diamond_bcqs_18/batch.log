@@ -1,0 +1,111 @@
+2026-11-17 17:01:22,120 | INFO | Input directory: /data/rl4ising/Ising_Model_Instances/data/3D/Diamond/BCQS/18
+2026-11-17 17:01:22,120 | INFO | Output directory: /home/cluxtc/maxcut_output/3D_Diamond_bcqs_18
+2026-11-17 17:01:22,120 | INFO | Found 20 graph files.
+2026-11-17 17:01:22,121 | INFO | =================================================================
+2026-11-17 17:01:22,121 | INFO | [1/20] Processing N18_seed0.txt
+2026-11-17 17:01:22,122 | INFO | N18_seed0.txt: 18 vertices, 24 edges
+2026-11-17 17:01:22,134 | INFO | Starting COPT optimization.
+2026-11-17 17:01:22,300 | INFO | SUCCESS: N18_seed0.txt | weighted cut = 2.875 | time = 0.174 s
+2026-11-17 17:01:22,300 | INFO | =================================================================
+2026-11-17 17:01:22,301 | INFO | [2/20] Processing N18_seed1.txt
+2026-11-17 17:01:22,302 | INFO | N18_seed1.txt: 18 vertices, 24 edges
+2026-11-17 17:01:22,310 | INFO | Starting COPT optimization.
+2026-11-17 17:01:22,502 | INFO | SUCCESS: N18_seed1.txt | weighted cut = 7.1640625 | time = 0.195 s
+2026-11-17 17:01:22,503 | INFO | =================================================================
+2026-11-17 17:01:22,503 | INFO | [3/20] Processing N18_seed2.txt
+2026-11-17 17:01:22,504 | INFO | N18_seed2.txt: 18 vertices, 24 edges
+2026-11-17 17:01:22,514 | INFO | Starting COPT optimization.
+2026-11-17 17:01:23,475 | INFO | SUCCESS: N18_seed2.txt | weighted cut = 3.078125 | time = 0.965 s
+2026-11-17 17:01:23,475 | INFO | =================================================================
+2026-11-17 17:01:23,475 | INFO | [4/20] Processing N18_seed3.txt
+2026-11-17 17:01:23,476 | INFO | N18_seed3.txt: 18 vertices, 24 edges
+2026-11-17 17:01:23,492 | INFO | Starting COPT optimization.
+2026-11-17 17:01:23,790 | INFO | SUCCESS: N18_seed3.txt | weighted cut = 8.4453125 | time = 0.310 s
+2026-11-17 17:01:23,790 | INFO | =================================================================
+2026-11-17 17:01:23,790 | INFO | [5/20] Processing N18_seed4.txt
+2026-11-17 17:01:23,791 | INFO | N18_seed4.txt: 18 vertices, 24 edges
+2026-11-17 17:01:23,799 | INFO | Starting COPT optimization.
+2026-11-17 17:01:23,969 | INFO | SUCCESS: N18_seed4.txt | weighted cut = 4.0390625 | time = 0.173 s
+2026-11-17 17:01:23,970 | INFO | =================================================================
+2026-11-17 17:01:23,970 | INFO | [6/20] Processing N18_seed5.txt
+2026-11-17 17:01:23,971 | INFO | N18_seed5.txt: 18 vertices, 24 edges
+2026-11-17 17:01:23,978 | INFO | Starting COPT optimization.
+2026-11-17 17:01:24,753 | INFO | SUCCESS: N18_seed5.txt | weighted cut = 7.0234375 | time = 0.777 s
+2026-11-17 17:01:24,753 | INFO | =================================================================
+2026-11-17 17:01:24,754 | INFO | [7/20] Processing N18_seed6.txt
+2026-11-17 17:01:24,755 | INFO | N18_seed6.txt: 18 vertices, 24 edges
+2026-11-17 17:01:24,763 | INFO | Starting COPT optimization.
+2026-11-17 17:01:24,933 | INFO | SUCCESS: N18_seed6.txt | weighted cut = 5.5703125 | time = 0.173 s
+2026-11-17 17:01:24,933 | INFO | =================================================================
+2026-11-17 17:01:24,933 | INFO | [8/20] Processing N18_seed7.txt
+2026-11-17 17:01:24,934 | INFO | N18_seed7.txt: 18 vertices, 24 edges
+2026-11-17 17:01:24,941 | INFO | Starting COPT optimization.
+2026-11-17 17:01:25,175 | INFO | SUCCESS: N18_seed7.txt | weighted cut = 7.703125 | time = 0.237 s
+2026-11-17 17:01:25,175 | INFO | =================================================================
+2026-11-17 17:01:25,175 | INFO | [9/20] Processing N18_seed8.txt
+2026-11-17 17:01:25,176 | INFO | N18_seed8.txt: 18 vertices, 24 edges
+2026-11-17 17:01:25,183 | INFO | Starting COPT optimization.
+2026-11-17 17:01:25,351 | INFO | SUCCESS: N18_seed8.txt | weighted cut = 6.2734375 | time = 0.171 s
+2026-11-17 17:01:25,351 | INFO | =================================================================
+2026-11-17 17:01:25,351 | INFO | [10/20] Processing N18_seed9.txt
+2026-11-17 17:01:25,352 | INFO | N18_seed9.txt: 18 vertices, 24 edges
+2026-11-17 17:01:25,360 | INFO | Starting COPT optimization.
+2026-11-17 17:01:26,311 | INFO | SUCCESS: N18_seed9.txt | weighted cut = 6.5625 | time = 0.945 s
+2026-11-17 17:01:26,311 | INFO | =================================================================
+2026-11-17 17:01:26,311 | INFO | [11/20] Processing N18_seed10.txt
+2026-11-17 17:01:26,312 | INFO | N18_seed10.txt: 18 vertices, 24 edges
+2026-11-17 17:01:26,323 | INFO | Starting COPT optimization.
+2026-11-17 17:01:26,604 | INFO | SUCCESS: N18_seed10.txt | weighted cut = 6.84375 | time = 0.288 s
+2026-11-17 17:01:26,605 | INFO | =================================================================
+2026-11-17 17:01:26,605 | INFO | [12/20] Processing N18_seed11.txt
+2026-11-17 17:01:26,606 | INFO | N18_seed11.txt: 18 vertices, 24 edges
+2026-11-17 17:01:26,614 | INFO | Starting COPT optimization.
+2026-11-17 17:01:26,792 | INFO | SUCCESS: N18_seed11.txt | weighted cut = 4.5546875 | time = 0.181 s
+2026-11-17 17:01:26,792 | INFO | =================================================================
+2026-11-17 17:01:26,792 | INFO | [13/20] Processing N18_seed12.txt
+2026-11-17 17:01:26,793 | INFO | N18_seed12.txt: 18 vertices, 24 edges
+2026-11-17 17:01:26,801 | INFO | Starting COPT optimization.
+2026-11-17 17:01:27,058 | INFO | SUCCESS: N18_seed12.txt | weighted cut = 5.1953125 | time = 0.259 s
+2026-11-17 17:01:27,058 | INFO | =================================================================
+2026-11-17 17:01:27,058 | INFO | [14/20] Processing N18_seed13.txt
+2026-11-17 17:01:27,059 | INFO | N18_seed13.txt: 18 vertices, 24 edges
+2026-11-17 17:01:27,068 | INFO | Starting COPT optimization.
+2026-11-17 17:01:27,863 | INFO | SUCCESS: N18_seed13.txt | weighted cut = 4.2734375 | time = 0.795 s
+2026-11-17 17:01:27,863 | INFO | =================================================================
+2026-11-17 17:01:27,863 | INFO | [15/20] Processing N18_seed14.txt
+2026-11-17 17:01:27,864 | INFO | N18_seed14.txt: 18 vertices, 24 edges
+2026-11-17 17:01:27,875 | INFO | Starting COPT optimization.
+2026-11-17 17:01:28,035 | INFO | SUCCESS: N18_seed14.txt | weighted cut = 3.9140625 | time = 0.166 s
+2026-11-17 17:01:28,035 | INFO | =================================================================
+2026-11-17 17:01:28,035 | INFO | [16/20] Processing N18_seed15.txt
+2026-11-17 17:01:28,036 | INFO | N18_seed15.txt: 18 vertices, 24 edges
+2026-11-17 17:01:28,044 | INFO | Starting COPT optimization.
+2026-11-17 17:01:28,330 | INFO | SUCCESS: N18_seed15.txt | weighted cut = 7.8984375 | time = 0.278 s
+2026-11-17 17:01:28,330 | INFO | =================================================================
+2026-11-17 17:01:28,330 | INFO | [17/20] Processing N18_seed16.txt
+2026-11-17 17:01:28,331 | INFO | N18_seed16.txt: 18 vertices, 24 edges
+2026-11-17 17:01:28,340 | INFO | Starting COPT optimization.
+2026-11-17 17:01:28,532 | INFO | SUCCESS: N18_seed16.txt | weighted cut = 3.5859375 | time = 0.196 s
+2026-11-17 17:01:28,532 | INFO | =================================================================
+2026-11-17 17:01:28,532 | INFO | [18/20] Processing N18_seed17.txt
+2026-11-17 17:01:28,533 | INFO | N18_seed17.txt: 18 vertices, 24 edges
+2026-11-17 17:01:28,541 | INFO | Starting COPT optimization.
+2026-11-17 17:01:28,722 | INFO | SUCCESS: N18_seed17.txt | weighted cut = 4.5625 | time = 0.184 s
+2026-11-17 17:01:28,722 | INFO | =================================================================
+2026-11-17 17:01:28,722 | INFO | [19/20] Processing N18_seed18.txt
+2026-11-17 17:01:28,726 | INFO | N18_seed18.txt: 18 vertices, 24 edges
+2026-11-17 17:01:28,734 | INFO | Starting COPT optimization.
+2026-11-17 17:01:29,673 | INFO | SUCCESS: N18_seed18.txt | weighted cut = 6.8125 | time = 0.935 s
+2026-11-17 17:01:29,674 | INFO | =================================================================
+2026-11-17 17:01:29,674 | INFO | [20/20] Processing N18_seed19.txt
+2026-11-17 17:01:29,675 | INFO | N18_seed19.txt: 18 vertices, 24 edges
+2026-11-17 17:01:29,708 | INFO | Starting COPT optimization.
+2026-11-17 17:01:30,179 | INFO | SUCCESS: N18_seed19.txt | weighted cut = 3.140625 | time = 0.496 s
+2026-11-17 17:01:30,182 | INFO | =================================================================
+2026-11-17 17:01:30,182 | INFO | BATCH COMPLETE
+2026-11-17 17:01:30,182 | INFO | Total files: 20
+2026-11-17 17:01:30,182 | INFO | Successful: 20
+2026-11-17 17:01:30,182 | INFO | Failed: 0
+2026-11-17 17:01:30,183 | INFO | Total elapsed time: 8.062 seconds
+2026-11-17 17:01:30,183 | INFO | Summary: /home/cluxtc/maxcut_output/3D_Diamond_bcqs_18/batch_summary.csv
+2026-11-17 17:01:30,183 | INFO | Batch log: /home/cluxtc/maxcut_output/3D_Diamond_bcqs_18/batch.log

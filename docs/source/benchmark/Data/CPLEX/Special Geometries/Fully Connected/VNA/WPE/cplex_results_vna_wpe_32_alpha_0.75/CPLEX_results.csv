@@ -1,0 +1,26 @@
+filename,objective_value,status,runtime_seconds
+wpe_32_0.75_seed_1.txt,-2.135932933323209,integer optimal solution,1.304
+wpe_32_0.75_seed_2.txt,-2.134507314923929,integer optimal solution,1.712
+wpe_32_0.75_seed_3.txt,-2.156247997072692,integer optimal solution,1.827
+wpe_32_0.75_seed_4.txt,-2.07676976525501,integer optimal solution,1.687
+wpe_32_0.75_seed_5.txt,-2.131656077842574,integer optimal solution,2.921
+wpe_32_0.75_seed_6.txt,-2.081759429696591,integer optimal solution,1.297
+wpe_32_0.75_seed_7.txt,-2.1444866443197874,integer optimal solution,1.955
+wpe_32_0.75_seed_8.txt,-2.117756297305185,integer optimal solution,2.391
+wpe_32_0.75_seed_9.txt,-2.113835846587885,integer optimal solution,1.301
+wpe_32_0.75_seed_10.txt,-2.1159742743370344,"integer optimal, tolerance",1.909
+wpe_32_0.75_seed_11.txt,-2.0963720196015814,integer optimal solution,2.239
+wpe_32_0.75_seed_12.txt,-2.112410227835073,integer optimal solution,1.964
+wpe_32_0.75_seed_13.txt,-2.124171580605661,integer optimal solution,1.593
+wpe_32_0.75_seed_14.txt,-2.1220331528742022,integer optimal solution,2.087
+wpe_32_0.75_seed_15.txt,-2.093877187248178,integer optimal solution,2.167
+wpe_32_0.75_seed_16.txt,-2.134863719351387,integer optimal solution,2.308
+wpe_32_0.75_seed_17.txt,-2.1373585519169067,integer optimal solution,2.142
+wpe_32_0.75_seed_18.txt,-2.1227459619765856,integer optimal solution,1.954
+wpe_32_0.75_seed_19.txt,-2.1209639389023773,integer optimal solution,1.847
+wpe_32_0.75_seed_20.txt,-2.144486644196034,integer optimal solution,2.405
+wpe_32_0.75_seed_21.txt,-2.1455558582562246,integer optimal solution,1.642
+wpe_32_0.75_seed_22.txt,-2.120607534457242,integer optimal solution,1.672
+wpe_32_0.75_seed_23.txt,-2.133438100863759,integer optimal solution,1.372
+wpe_32_0.75_seed_24.txt,-2.1498327138252322,integer optimal solution,1.970
+wpe_32_0.75_seed_25.txt,-2.0935207827500064,integer optimal solution,1.237

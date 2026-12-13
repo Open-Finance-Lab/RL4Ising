@@ -1,0 +1,4 @@
+file,vertices,edges,weighted_cut_value,binary_solution,runtime_seconds,status,error
+t3g7_5555.txt,,,,,0.083453,FAILED,"4, (LICENSE) Fail to solve problem"
+t3g7_6666.txt,,,,,0.153082,FAILED,"4, (LICENSE) Fail to solve problem"
+t3g7_7777.txt,,,,,0.528031,FAILED,"4, (LICENSE) Fail to solve problem"

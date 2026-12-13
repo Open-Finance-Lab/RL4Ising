@@ -1,0 +1,11 @@
+file,vertices,edges,weighted_cut_value,binary_solution,runtime_seconds,status,error
+N56_seed0.txt,,,,,0.118763,FAILED,"4, (LICENSE) Fail to solve problem"
+N56_seed1.txt,,,,,0.165288,FAILED,"4, (LICENSE) Fail to solve problem"
+N56_seed2.txt,,,,,0.549404,FAILED,"4, (LICENSE) Fail to solve problem"
+N56_seed3.txt,,,,,0.113749,FAILED,"4, (LICENSE) Fail to solve problem"
+N56_seed4.txt,,,,,0.142921,FAILED,"4, (LICENSE) Fail to solve problem"
+N56_seed5.txt,,,,,0.103003,FAILED,"4, (LICENSE) Fail to solve problem"
+N56_seed6.txt,,,,,0.102626,FAILED,"4, (LICENSE) Fail to solve problem"
+N56_seed7.txt,,,,,0.110072,FAILED,"4, (LICENSE) Fail to solve problem"
+N56_seed8.txt,,,,,0.104476,FAILED,"4, (LICENSE) Fail to solve problem"
+N56_seed9.txt,,,,,0.108964,FAILED,"4, (LICENSE) Fail to solve problem"
